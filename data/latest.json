@@ -1,12 +1,86 @@
 {
-  "edition": "2026-12-07",
-  "updatedAt": "2026/12/7 13:24",
+  "edition": "2026-12-09",
+  "updatedAt": "2026/12/9 16:44",
   "period": "最近72小時",
   "collectionMode": "RSS_ONLY",
   "refreshMode": "FULL_BATCH_15",
-  "refreshBatch": "f5cb1c383cbf",
-  "refreshedAt": "2026-12-07T05:24:02.606Z",
+  "refreshBatch": "5091b2436253",
+  "refreshedAt": "2026-12-09T08:44:16.815Z",
   "items": [
+    {
+      "id": "51ead1b835212bb8",
+      "source": "財政部本部新聞RSS",
+      "title": "個人因調職或非自願離職交易房地，如該房地未經設籍及居住，不適用房地合一所得稅20%稅率",
+      "published_at": "2026-12-07T03:00:00.000Z",
+      "original_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f71533d65a0844a591e88dae1e8c6eb4",
+      "google_news_url": null,
+      "excerpt": "財政部北區國稅局表示，依所得稅法第14條之4第3項第1款第5目規定，個人因財政部公告之調職、非自願離職或其他非自願性因素之情形，而出售持有期間在5年以下之房屋、土地者，房地合一所得稅稅率為20%。 該局進一步說明，財政部於110年6月11日公告前揭調職或非自願離職20%稅率的適用要件為「個人或其配偶於工作地點購買房屋、土地，辦竣戶籍登記並居住，且無出租、供營業或執行業務使用，嗣因調職或符合就業保險法第11條第3項規定之非自願離職，或符合職業災害勞工保護法第24條規定終止勞動契",
+      "image_url": null,
+      "category": "稅務",
+      "region": "全台灣",
+      "keywords": [
+        "預售屋"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 90,
+      "fetch_status": "rss_ok",
+      "sources": [
+        {
+          "source": "財政部本部新聞RSS",
+          "published_at": "2026-12-07T03:00:00.000Z",
+          "original_url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f71533d65a0844a591e88dae1e8c6eb4",
+          "google_news_url": null
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-07",
+      "relativeTime": "72小時內",
+      "url": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=f71533d65a0844a591e88dae1e8c6eb4",
+      "summary": "財政部北區國稅局表示，依所得稅法第14條之4第3項第1款第5目規定，個人因財政部公告之調職、非自願離職或其他非自願性因素之情形，而出售持有期間在5年以下之房屋、土地者，房地合一所得稅稅率為20%。 該局進一步說明，財政部於110年6月11日公告前揭調職或非自願離職20%稅率的適用要件為「個人或其配偶於工作地點購買房屋、土地，辦竣戶籍登記並居住，且無出租、供營業或執行業務使用，嗣因調職或符合就業保險法第11條第3項規定之非自願離職，或符合職業災害勞工保護法第24條規定終止勞動契"
+    },
+    {
+      "id": "267fd90ef866364c",
+      "source": "臺中垃圾清運大車隊",
+      "title": "「2027台中最強跨年夜」12/31水湳登場！周湯豪、理想混蛋、美秀集團等接力演出新聞局長邀大家迎新年",
+      "published_at": "2026-12-08T07:36:29.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0OHgwMFZqYTUyRzZJcFJiQ0ZyemJwZGY5bkVickVrNzFsSF9qdDRFb1lwazVjMjRxaWJlNzc1Q3Zza1VKUUhpOWpWT2tlQzJnTEtTN2pPTlFoMFZqYktpalNJUnFkeGl5QlM1ag?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0OHgwMFZqYTUyRzZJcFJiQ0ZyemJwZGY5bkVickVrNzFsSF9qdDRFb1lwazVjMjRxaWJlNzc1Q3Zza1VKUUhpOWpWT2tlQzJnTEtTN2pPTlFoMFZqYktpalNJUnFkeGl5QlM1ag?oc=5",
+      "excerpt": "「2027台中最強跨年夜」12/31水湳登場！周湯豪、理想混蛋、美秀集團等接力演出新聞局長邀大家迎新年 臺中垃圾清運大車隊",
+      "image_url": null,
+      "category": "台中建設",
+      "region": "台中市西屯區",
+      "keywords": [
+        "水湳"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 80,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "臺中垃圾清運大車隊",
+          "published_at": "2026-12-08T07:36:29.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0OHgwMFZqYTUyRzZJcFJiQ0ZyemJwZGY5bkVickVrNzFsSF9qdDRFb1lwazVjMjRxaWJlNzc1Q3Zza1VKUUhpOWpWT2tlQzJnTEtTN2pPTlFoMFZqYktpalNJUnFkeGl5QlM1ag?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0OHgwMFZqYTUyRzZJcFJiQ0ZyemJwZGY5bkVickVrNzFsSF9qdDRFb1lwazVjMjRxaWJlNzc1Q3Zza1VKUUhpOWpWT2tlQzJnTEtTN2pPTlFoMFZqYktpalNJUnFkeGl5QlM1ag?oc=5"
+        },
+        {
+          "source": "臺中市政府全球資訊網",
+          "published_at": "2026-12-08T05:55:25.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LQTFYOV94UEE1YjR6V3lFQVhnLS1CMGhzTEgzR3ZHZXdvOW1FYm9IbUFfaGhzLTJWa2FzVG04aWlLZmNobUtISU5MWVZnN2cweEd4NlZxRGJTQXR1aFc0?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LQTFYOV94UEE1YjR6V3lFQVhnLS1CMGhzTEgzR3ZHZXdvOW1FYm9IbUFfaGhzLTJWa2FzVG04aWlLZmNobUtISU5MWVZnN2cweEd4NlZxRGJTQXR1aFc0?oc=5"
+        }
+      ],
+      "buyerTalk": "這則台中區域或建設消息可以當作選屋參考，但規劃、動工和完工是不同階段，不代表周邊房價一定會上漲。建議實際走訪生活圈，確認通勤、噪音與未來供給，再比較同社區近期實價。喜歡物件可以談，但還是要守住自己的預算。",
+      "sellerTalk": "區域建設能增加買方對生活圈的注意，但真正影響成交的仍是距離、便利性、屋況與價格。建議把已完成、施工中及規劃中的內容說清楚，再用同社區近期成交設定合理開價。若帶看後反覆出現相同疑慮，就調整說明、整理方式或銷售條件。",
+      "publishedAt": "2026-12-08",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0OHgwMFZqYTUyRzZJcFJiQ0ZyemJwZGY5bkVickVrNzFsSF9qdDRFb1lwazVjMjRxaWJlNzc1Q3Zza1VKUUhpOWpWT2tlQzJnTEtTN2pPTlFoMFZqYktpalNJUnFkeGl5QlM1ag?oc=5",
+      "summary": "「2027台中最強跨年夜」12/31水湳登場！周湯豪、理想混蛋、美秀集團等接力演出新聞局長邀大家迎新年 臺中垃圾清運大車隊"
+    },
     {
       "id": "89af8cc6fae260fb",
       "source": "臺中市政府消防局",
@@ -21,10 +95,10 @@
       "keywords": [
         "水湳"
       ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 75,
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 65,
       "fetch_status": "google_news_redirect",
       "sources": [
         {
@@ -55,10 +129,10 @@
       "keywords": [
         "水湳"
       ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 74,
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 65,
       "fetch_status": "google_news_redirect",
       "sources": [
         {
@@ -76,475 +150,396 @@
       "summary": "第八救災救護大隊水湳分隊-救護訓練-頭部創傷（剷式擔架）、 穿刺傷及政令宣導 臺中市政府消防局"
     },
     {
-      "id": "d7279d31a1b8a4e5",
-      "source": "ETtoday房產雲",
-      "title": "央行連2鬆也沒用！台中房市交易探低點 住宅開工量暴跌55％",
-      "published_at": "2026-12-06T08:00:00.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pT1BMNW5FOU5tb2FOazNsMk5mejdyYVhmckhqMEtzTEtPUUJsTFZzNUpjQXNpYnJEcnpsajhPcHBSTzBBSkpPVEF6UVNPUdIBTkFVX3lxTE1pT1BMNW5FOU5tb2FOazNsMk5mejdyYVhmckhqMEtzTEtPUUJsTFZzNUpjQXNpYnJEcnpsajhPcHBSTzBBSkpPVEF6UVNPUQ?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pT1BMNW5FOU5tb2FOazNsMk5mejdyYVhmckhqMEtzTEtPUUJsTFZzNUpjQXNpYnJEcnpsajhPcHBSTzBBSkpPVEF6UVNPUdIBTkFVX3lxTE1pT1BMNW5FOU5tb2FOazNsMk5mejdyYVhmckhqMEtzTEtPUUJsTFZzNUpjQXNpYnJEcnpsajhPcHBSTzBBSkpPVEF6UVNPUQ?oc=5",
-      "excerpt": "央行連2鬆也沒用！台中房市交易探低點 住宅開工量暴跌55％ ETtoday房產雲",
-      "image_url": null,
-      "category": "房貸金融",
-      "region": "台中市",
-      "keywords": [
-        "房市",
-        "央行"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 70,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "ETtoday房產雲",
-          "published_at": "2026-12-06T08:00:00.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sOGRhcEJvUHQtTHBnVWwyLTUyMVBvd3NubmwxUVBaVURzNEVHUGpvaURXd1RjQVdkNUtpOTJxczk4M241YVVBZmdaZ0VVNDjSAU5BVV95cUxNaU9QTDVuRTlObW9hTmszbDJOZno3cmFYZnJIajBLc0xLT1FCbExWczVKY0FzaWJyRHJ6bGo4T3BwUk8wQUpKT1RBelFTT1E?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1sOGRhcEJvUHQtTHBnVWwyLTUyMVBvd3NubmwxUVBaVURzNEVHUGpvaURXd1RjQVdkNUtpOTJxczk4M241YVVBZmdaZ0VVNDjSAU5BVV95cUxNaU9QTDVuRTlObW9hTmszbDJOZno3cmFYZnJIajBLc0xLT1FCbExWczVKY0FzaWJyRHJ6bGo4T3BwUk8wQUpKT1RBelFTT1E?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-06",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pT1BMNW5FOU5tb2FOazNsMk5mejdyYVhmckhqMEtzTEtPUUJsTFZzNUpjQXNpYnJEcnpsajhPcHBSTzBBSkpPVEF6UVNPUdIBTkFVX3lxTE1pT1BMNW5FOU5tb2FOazNsMk5mejdyYVhmckhqMEtzTEtPUUJsTFZzNUpjQXNpYnJEcnpsajhPcHBSTzBBSkpPVEF6UVNPUQ?oc=5",
-      "summary": "央行連2鬆也沒用！台中房市交易探低點 住宅開工量暴跌55％ ETtoday房產雲"
-    },
-    {
-      "id": "0987e8111458e162",
-      "source": "中央社產經證券RSS",
-      "title": "柔佛新加坡捷運逐漸完工 跨境生活圈吸通勤投資族搶進新山房市",
-      "published_at": "2026-12-06T07:03:18.000Z",
-      "original_url": "https://www.cna.com.tw/news/aopl/202612060106.aspx",
-      "google_news_url": null,
-      "excerpt": "（中央社記者吳昇鴻新加坡／新山6日專電）連接新加坡兀蘭北站與馬來西亞新山的「柔新捷運」（RTS Link），預計明年初通車。隨著工程逐漸完工，加上經濟特區政策推進，新山房市迎來的跨境居住潮已浮上檯面。",
+      "id": "7ba11e30eb613f99",
+      "source": "AAstocks",
+      "title": "《內房》官媒發文解讀房地產政策信號駁斥外媒抹黑市場調控措施財經新聞Financial News",
+      "published_at": "2026-12-09T07:19:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVmNQR3RXZTZwMGZqWmtfXzN6QkgxUUdGRlRTQ2dFMHgwc0Z1VkhFaUtTWVR4ZkNzTjR6MmdFSWlNSWNMMXFaSVJfei1PN2k1MEpzUWJaQXZnTnVtSzIteDlNRUZsY210SDZjZDE3NXNzQUoxbVRDSFpGY3gxaVVSVHphTDFOQQ?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVmNQR3RXZTZwMGZqWmtfXzN6QkgxUUdGRlRTQ2dFMHgwc0Z1VkhFaUtTWVR4ZkNzTjR6MmdFSWlNSWNMMXFaSVJfei1PN2k1MEpzUWJaQXZnTnVtSzIteDlNRUZsY210SDZjZDE3NXNzQUoxbVRDSFpGY3gxaVVSVHphTDFOQQ?oc=5",
+      "excerpt": "《內房》官媒發文解讀房地產政策信號駁斥外媒抹黑市場調控措施財經新聞Financial News AAstocks",
       "image_url": null,
       "category": "政策法規",
-      "region": "全台灣",
-      "keywords": [
-        "房市"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 65,
-      "fetch_status": "rss_ok",
-      "sources": [
-        {
-          "source": "經濟日報",
-          "published_at": "2026-12-06T07:12:24.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuREFzNzNwTVllSGtmVVF1dDlKaDB1VjYxdXRzZG1nNjhZVmZqZWQ2YmExWENZaFpnX25uWlBfa2oyaGY0SFRKUVk3WWk2QkNLSzd1SU1ZMkVIRmtVZmozUVBtaXhqTjNWSkV2MzFRRlYwR0tYX3BVQ2xQY9IBX0FVX3lxTE5Lbl85bjgyM3VQVV8zYjNDNE1nX3h3RXNEdGo4OHFSMjZIWE53MU51WkdwdnZzTDdCYkUwZ0lXaHpXczI3UFdfN1JGbm1nQlBRZWduSGpTVEQ5MFBTTjhr?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuREFzNzNwTVllSGtmVVF1dDlKaDB1VjYxdXRzZG1nNjhZVmZqZWQ2YmExWENZaFpnX25uWlBfa2oyaGY0SFRKUVk3WWk2QkNLSzd1SU1ZMkVIRmtVZmozUVBtaXhqTjNWSkV2MzFRRlYwR0tYX3BVQ2xQY9IBX0FVX3lxTE5Lbl85bjgyM3VQVV8zYjNDNE1nX3h3RXNEdGo4OHFSMjZIWE53MU51WkdwdnZzTDdCYkUwZ0lXaHpXczI3UFdfN1JGbm1nQlBRZWduSGpTVEQ5MFBTTjhr?oc=5"
-        },
-        {
-          "source": "中央社產經證券RSS",
-          "published_at": "2026-12-06T07:03:18.000Z",
-          "original_url": "https://www.cna.com.tw/news/aopl/202612060106.aspx",
-          "google_news_url": null
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-06",
-      "relativeTime": "72小時內",
-      "url": "https://www.cna.com.tw/news/aopl/202612060106.aspx",
-      "summary": "（中央社記者吳昇鴻新加坡／新山6日專電）連接新加坡兀蘭北站與馬來西亞新山的「柔新捷運」（RTS Link），預計明年初通車。隨著工程逐漸完工，加上經濟特區政策推進，新山房市迎來的跨境居住潮已浮上檯面。"
-    },
-    {
-      "id": "ab40f0e3a756db01",
-      "source": "經濟日報",
-      "title": "政策鬆了、買氣沒動！這字相隔15年再度成為房市代表字 | 房市話題 | 房市",
-      "published_at": "2026-12-07T02:54:34.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JV0h5STMzY3VUaXNXcTRVcGtnSy1BRWNfYzZENDhZd1o4VFVNZFFsS0xldXFUSTYxejhLRmR5d1h6S2oxV25IY2JoRTBGY091WVRaMXQ3SWZvZw?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JV0h5STMzY3VUaXNXcTRVcGtnSy1BRWNfYzZENDhZd1o4VFVNZFFsS0xldXFUSTYxejhLRmR5d1h6S2oxV25IY2JoRTBGY091WVRaMXQ3SWZvZw?oc=5",
-      "excerpt": "政策鬆了、買氣沒動！這字相隔15年再度成為房市代表字 | 房市話題 | 房市 經濟日報",
-      "image_url": null,
-      "category": "政策法規",
-      "region": "全台灣",
-      "keywords": [
-        "房市"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 63,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "經濟日報",
-          "published_at": "2026-12-07T02:54:34.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JV0h5STMzY3VUaXNXcTRVcGtnSy1BRWNfYzZENDhZd1o4VFVNZFFsS0xldXFUSTYxejhLRmR5d1h6S2oxV25IY2JoRTBGY091WVRaMXQ3SWZvZw?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JV0h5STMzY3VUaXNXcTRVcGtnSy1BRWNfYzZENDhZd1o4VFVNZFFsS0xldXFUSTYxejhLRmR5d1h6S2oxV25IY2JoRTBGY091WVRaMXQ3SWZvZw?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-07",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JV0h5STMzY3VUaXNXcTRVcGtnSy1BRWNfYzZENDhZd1o4VFVNZFFsS0xldXFUSTYxejhLRmR5d1h6S2oxV25IY2JoRTBGY091WVRaMXQ3SWZvZw?oc=5",
-      "summary": "政策鬆了、買氣沒動！這字相隔15年再度成為房市代表字 | 房市話題 | 房市 經濟日報"
-    },
-    {
-      "id": "76cb409a6b1b8193",
-      "source": "經濟日報",
-      "title": "政策鬆了、買氣沒動！這字相隔15年再度成為房市代表字",
-      "published_at": "2026-12-07T02:54:34.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KQlRjYXMtcl9sak9KQW5YamZobTdtNkV3RTZ4ZXVoYjdlWXJEUjdhWHd6dUpacVBRUFZkRGtnMjlJZUZiTWVqaW84ZnlWc1EtYVVkTmxaVFZEVUFtZWNV0gFfQVVfeXFMT0pCVGNhcy1yX2xqT0pBblhqZmhtN202RXdFNnhldWhiN2VZckRSN2FYd3p1SlpxUFFQVmREa2cyOUllRmJNZWppbzhmeVZzUS1hVWRObFpUVkRVQW1lY1U?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KQlRjYXMtcl9sak9KQW5YamZobTdtNkV3RTZ4ZXVoYjdlWXJEUjdhWHd6dUpacVBRUFZkRGtnMjlJZUZiTWVqaW84ZnlWc1EtYVVkTmxaVFZEVUFtZWNV0gFfQVVfeXFMT0pCVGNhcy1yX2xqT0pBblhqZmhtN202RXdFNnhldWhiN2VZckRSN2FYd3p1SlpxUFFQVmREa2cyOUllRmJNZWppbzhmeVZzUS1hVWRObFpUVkRVQW1lY1U?oc=5",
-      "excerpt": "政策鬆了、買氣沒動！這字相隔15年再度成為房市代表字 經濟日報",
-      "image_url": null,
-      "category": "政策法規",
-      "region": "全台灣",
-      "keywords": [
-        "房市"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 63,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "經濟日報",
-          "published_at": "2026-12-07T02:54:34.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KQlRjYXMtcl9sak9KQW5YamZobTdtNkV3RTZ4ZXVoYjdlWXJEUjdhWHd6dUpacVBRUFZkRGtnMjlJZUZiTWVqaW84ZnlWc1EtYVVkTmxaVFZEVUFtZWNV0gFfQVVfeXFMT0pCVGNhcy1yX2xqT0pBblhqZmhtN202RXdFNnhldWhiN2VZckRSN2FYd3p1SlpxUFFQVmREa2cyOUllRmJNZWppbzhmeVZzUS1hVWRObFpUVkRVQW1lY1U?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KQlRjYXMtcl9sak9KQW5YamZobTdtNkV3RTZ4ZXVoYjdlWXJEUjdhWHd6dUpacVBRUFZkRGtnMjlJZUZiTWVqaW84ZnlWc1EtYVVkTmxaVFZEVUFtZWNV0gFfQVVfeXFMT0pCVGNhcy1yX2xqT0pBblhqZmhtN202RXdFNnhldWhiN2VZckRSN2FYd3p1SlpxUFFQVmREa2cyOUllRmJNZWppbzhmeVZzUS1hVWRObFpUVkRVQW1lY1U?oc=5"
-        },
-        {
-          "source": "UDN",
-          "published_at": "2026-12-07T02:54:33.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Nd004eUV4SUItajBEaWRIOE84VzVrYW5zcUMtZU5QemtUOWdzQVFNdjJXYVZld1Z4Nk9jQklROHhBWERTc2pCdjRkUkZOVlZT0gFWQVVfeXFMTTZLN1NDbnNrbU14YnhXTDRZbmdtaE9keU5UOVZfcXVzb3ZzZ3F3TEkyMGcwRzlxUVpMNFFyOEFWdFBpRGtZLTFFQ1l0eVpINmd4ZTA4UXc?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Nd004eUV4SUItajBEaWRIOE84VzVrYW5zcUMtZU5QemtUOWdzQVFNdjJXYVZld1Z4Nk9jQklROHhBWERTc2pCdjRkUkZOVlZT0gFWQVVfeXFMTTZLN1NDbnNrbU14YnhXTDRZbmdtaE9keU5UOVZfcXVzb3ZzZ3F3TEkyMGcwRzlxUVpMNFFyOEFWdFBpRGtZLTFFQ1l0eVpINmd4ZTA4UXc?oc=5"
-        },
-        {
-          "source": "udn房地產",
-          "published_at": "2026-12-07T02:54:33.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tZFZwWjlzYkFoTkVkcjdreXVlekhiTk9CLWF5bk1pb2dGUmlzanpLMHV4cVpvUDFncFJPMUZiTlFvRUMyRGc1UWFSZ0NjSnR0aW9laEtNbXBjdGx40gFiQVVfeXFMTzFjUWFjaFdDQkVhLXFQMTgxblpOV1FHSGlKMDVPSmJGU21PUlpfTjJ5MEw4SHY5QlctNmhFTkMxSE9xQ1FndWozZi1HLVQ4VUlOVVFTczVSRFRYTHJOZ0MtZlE?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9tZFZwWjlzYkFoTkVkcjdreXVlekhiTk9CLWF5bk1pb2dGUmlzanpLMHV4cVpvUDFncFJPMUZiTlFvRUMyRGc1UWFSZ0NjSnR0aW9laEtNbXBjdGx40gFiQVVfeXFMTzFjUWFjaFdDQkVhLXFQMTgxblpOV1FHSGlKMDVPSmJGU21PUlpfTjJ5MEw4SHY5QlctNmhFTkMxSE9xQ1FndWozZi1HLVQ4VUlOVVFTczVSRFRYTHJOZ0MtZlE?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-07",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KQlRjYXMtcl9sak9KQW5YamZobTdtNkV3RTZ4ZXVoYjdlWXJEUjdhWHd6dUpacVBRUFZkRGtnMjlJZUZiTWVqaW84ZnlWc1EtYVVkTmxaVFZEVUFtZWNV0gFfQVVfeXFMT0pCVGNhcy1yX2xqT0pBblhqZmhtN202RXdFNnhldWhiN2VZckRSN2FYd3p1SlpxUFFQVmREa2cyOUllRmJNZWppbzhmeVZzUS1hVWRObFpUVkRVQW1lY1U?oc=5",
-      "summary": "政策鬆了、買氣沒動！這字相隔15年再度成為房市代表字 經濟日報"
-    },
-    {
-      "id": "03010d28265b8f45",
-      "source": "udn房地產",
-      "title": "關稅股災期間租客突喊退租！得勝老闆憶心酸往事：別急著問朋友股票賠多少",
-      "published_at": "2026-12-07T01:41:00.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16SUZqZUdqQ1BreWFQb1BLUTRNaWdLYVFHMUFHZVdmZW1vRHlsSVN6VkQyUUY4bk1tRWlOTnprWDJNVkJ2eDhiS1Z5Q014cTA0OTI5TDR1OWtEMGYx0gFiQVVfeXFMTTdTMHhQTk1hNFluM3JqWC1ENGhQc2RNVXo1ZFp2SENMRXZLaS1mSmlOLVhuZ3EtNklFcmpSaWRPOTVRd3ZXa1A0S0UxazNDelRBLVlkUmNtUHUtcWNFNENJVFE?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16SUZqZUdqQ1BreWFQb1BLUTRNaWdLYVFHMUFHZVdmZW1vRHlsSVN6VkQyUUY4bk1tRWlOTnprWDJNVkJ2eDhiS1Z5Q014cTA0OTI5TDR1OWtEMGYx0gFiQVVfeXFMTTdTMHhQTk1hNFluM3JqWC1ENGhQc2RNVXo1ZFp2SENMRXZLaS1mSmlOLVhuZ3EtNklFcmpSaWRPOTVRd3ZXa1A0S0UxazNDelRBLVlkUmNtUHUtcWNFNENJVFE?oc=5",
-      "excerpt": "關稅股災期間租客突喊退租！得勝老闆憶心酸往事：別急著問朋友股票賠多少 udn房地產",
-      "image_url": null,
-      "category": "其他區域",
       "region": "全台灣",
       "keywords": [
         "房地產"
       ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 62,
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 64,
       "fetch_status": "google_news_redirect",
       "sources": [
         {
-          "source": "udn房地產",
-          "published_at": "2026-12-07T01:41:00.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16SUZqZUdqQ1BreWFQb1BLUTRNaWdLYVFHMUFHZVdmZW1vRHlsSVN6VkQyUUY4bk1tRWlOTnprWDJNVkJ2eDhiS1Z5Q014cTA0OTI5TDR1OWtEMGYx0gFiQVVfeXFMTTdTMHhQTk1hNFluM3JqWC1ENGhQc2RNVXo1ZFp2SENMRXZLaS1mSmlOLVhuZ3EtNklFcmpSaWRPOTVRd3ZXa1A0S0UxazNDelRBLVlkUmNtUHUtcWNFNENJVFE?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16SUZqZUdqQ1BreWFQb1BLUTRNaWdLYVFHMUFHZVdmZW1vRHlsSVN6VkQyUUY4bk1tRWlOTnprWDJNVkJ2eDhiS1Z5Q014cTA0OTI5TDR1OWtEMGYx0gFiQVVfeXFMTTdTMHhQTk1hNFluM3JqWC1ENGhQc2RNVXo1ZFp2SENMRXZLaS1mSmlOLVhuZ3EtNklFcmpSaWRPOTVRd3ZXa1A0S0UxazNDelRBLVlkUmNtUHUtcWNFNENJVFE?oc=5"
+          "source": "AAstocks",
+          "published_at": "2026-12-09T07:19:00.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVmNQR3RXZTZwMGZqWmtfXzN6QkgxUUdGRlRTQ2dFMHgwc0Z1VkhFaUtTWVR4ZkNzTjR6MmdFSWlNSWNMMXFaSVJfei1PN2k1MEpzUWJaQXZnTnVtSzIteDlNRUZsY210SDZjZDE3NXNzQUoxbVRDSFpGY3gxaVVSVHphTDFOQQ?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVmNQR3RXZTZwMGZqWmtfXzN6QkgxUUdGRlRTQ2dFMHgwc0Z1VkhFaUtTWVR4ZkNzTjR6MmdFSWlNSWNMMXFaSVJfei1PN2k1MEpzUWJaQXZnTnVtSzIteDlNRUZsY210SDZjZDE3NXNzQUoxbVRDSFpGY3gxaVVSVHphTDFOQQ?oc=5"
         }
       ],
-      "buyerTalk": "這則台中區域或建設消息可以當作選屋參考，但規劃、動工和完工是不同階段，不代表周邊房價一定會上漲。建議實際走訪生活圈，確認通勤、噪音與未來供給，再比較同社區近期實價。喜歡物件可以談，但還是要守住自己的預算。",
-      "sellerTalk": "區域建設能增加買方對生活圈的注意，但真正影響成交的仍是距離、便利性、屋況與價格。建議把已完成、施工中及規劃中的內容說清楚，再用同社區近期成交設定合理開價。若帶看後反覆出現相同疑慮，就調整說明、整理方式或銷售條件。",
-      "publishedAt": "2026-12-07",
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-09",
       "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16SUZqZUdqQ1BreWFQb1BLUTRNaWdLYVFHMUFHZVdmZW1vRHlsSVN6VkQyUUY4bk1tRWlOTnprWDJNVkJ2eDhiS1Z5Q014cTA0OTI5TDR1OWtEMGYx0gFiQVVfeXFMTTdTMHhQTk1hNFluM3JqWC1ENGhQc2RNVXo1ZFp2SENMRXZLaS1mSmlOLVhuZ3EtNklFcmpSaWRPOTVRd3ZXa1A0S0UxazNDelRBLVlkUmNtUHUtcWNFNENJVFE?oc=5",
-      "summary": "關稅股災期間租客突喊退租！得勝老闆憶心酸往事：別急著問朋友股票賠多少 udn房地產"
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVmNQR3RXZTZwMGZqWmtfXzN6QkgxUUdGRlRTQ2dFMHgwc0Z1VkhFaUtTWVR4ZkNzTjR6MmdFSWlNSWNMMXFaSVJfei1PN2k1MEpzUWJaQXZnTnVtSzIteDlNRUZsY210SDZjZDE3NXNzQUoxbVRDSFpGY3gxaVVSVHphTDFOQQ?oc=5",
+      "summary": "《內房》官媒發文解讀房地產政策信號駁斥外媒抹黑市場調控措施財經新聞Financial News AAstocks"
     },
     {
-      "id": "cbd818cce623dba3",
-      "source": "PChome Online 新聞",
-      "title": "央行12月升息預期升溫！半碼升息牽動房貸成本金融業看法仍有分歧- 生活新聞",
-      "published_at": "2026-12-07T00:43:26.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmZEei11V29xeWtpZWE1TTREVng3T0FtUlRpeENMLUxuSjA5eFYxREVLLXQ0TEp1Q0cwajVnMFVIWFhCc0hqd20wY0lnTFRxb09NU0JvRzJ4QmJlNjRZaWFoenQySjhRY09wSjREczd2VzBITXBIbjNENmRodXVyY1RxT0tPRExD?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmZEei11V29xeWtpZWE1TTREVng3T0FtUlRpeENMLUxuSjA5eFYxREVLLXQ0TEp1Q0cwajVnMFVIWFhCc0hqd20wY0lnTFRxb09NU0JvRzJ4QmJlNjRZaWFoenQySjhRY09wSjREczd2VzBITXBIbjNENmRodXVyY1RxT0tPRExD?oc=5",
-      "excerpt": "央行12月升息預期升溫！半碼升息牽動房貸成本金融業看法仍有分歧- 生活新聞 PChome Online 新聞",
+      "id": "1174e382fef94883",
+      "source": "AAstocks",
+      "title": "《內房》官媒發文解讀房地產政策信號 駁斥外媒抹黑市場調控措施",
+      "published_at": "2026-12-09T07:19:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekVobmlPMTA3clp6RXR6blZtNDJKbndKeWhyRlROTmxVUTJnek9qRFZyRVdaWGtlaVhNSzBGVENpTHlaTFFEVWtQMkZsRWxDTUlKUHFZaXV2WkVvSjVMNHRzcDRvUXE3OUlsNWxuU19iaXNGTFhMcWJYUm0wdmJkcTRtY1I?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekVobmlPMTA3clp6RXR6blZtNDJKbndKeWhyRlROTmxVUTJnek9qRFZyRVdaWGtlaVhNSzBGVENpTHlaTFFEVWtQMkZsRWxDTUlKUHFZaXV2WkVvSjVMNHRzcDRvUXE3OUlsNWxuU19iaXNGTFhMcWJYUm0wdmJkcTRtY1I?oc=5",
+      "excerpt": "《內房》官媒發文解讀房地產政策信號 駁斥外媒抹黑市場調控措施 AAstocks",
+      "image_url": null,
+      "category": "政策法規",
+      "region": "全台灣",
+      "keywords": [
+        "房地產"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 64,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "AAstocks",
+          "published_at": "2026-12-09T07:19:00.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekVobmlPMTA3clp6RXR6blZtNDJKbndKeWhyRlROTmxVUTJnek9qRFZyRVdaWGtlaVhNSzBGVENpTHlaTFFEVWtQMkZsRWxDTUlKUHFZaXV2WkVvSjVMNHRzcDRvUXE3OUlsNWxuU19iaXNGTFhMcWJYUm0wdmJkcTRtY1I?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekVobmlPMTA3clp6RXR6blZtNDJKbndKeWhyRlROTmxVUTJnek9qRFZyRVdaWGtlaVhNSzBGVENpTHlaTFFEVWtQMkZsRWxDTUlKUHFZaXV2WkVvSjVMNHRzcDRvUXE3OUlsNWxuU19iaXNGTFhMcWJYUm0wdmJkcTRtY1I?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-09",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOekVobmlPMTA3clp6RXR6blZtNDJKbndKeWhyRlROTmxVUTJnek9qRFZyRVdaWGtlaVhNSzBGVENpTHlaTFFEVWtQMkZsRWxDTUlKUHFZaXV2WkVvSjVMNHRzcDRvUXE3OUlsNWxuU19iaXNGTFhMcWJYUm0wdmJkcTRtY1I?oc=5",
+      "summary": "《內房》官媒發文解讀房地產政策信號 駁斥外媒抹黑市場調控措施 AAstocks"
+    },
+    {
+      "id": "79fc3a0b780bf999",
+      "source": "UDN",
+      "title": "排富還是排窮？新青安所得50萬元以下申貸人數年減47%",
+      "published_at": "2026-12-09T04:31:19.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTms5MGtYWkhXWnNoNFpuNGxfWXRGOWtfR3hnTmxMQU9TOE9PRm1XOTRfT25HcHp0RXpyTnM3U3gyMFZSanlhb2JHUTNyTzI2ZExlQ1lB0gFWQVVfeXFMTkFOazkwa1haSFdac2g0Wm40bF9ZdEY5a19HeGdObExBT1M4T09GbVc5NF9PbkdwenRFenJOczdTeDIwVlJqeWFvYkdRM3JPMjZkTGVDWUE?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTms5MGtYWkhXWnNoNFpuNGxfWXRGOWtfR3hnTmxMQU9TOE9PRm1XOTRfT25HcHp0RXpyTnM3U3gyMFZSanlhb2JHUTNyTzI2ZExlQ1lB0gFWQVVfeXFMTkFOazkwa1haSFdac2g0Wm40bF9ZdEY5a19HeGdObExBT1M4T09GbVc5NF9PbkdwenRFenJOczdTeDIwVlJqeWFvYkdRM3JPMjZkTGVDWUE?oc=5",
+      "excerpt": "排富還是排窮？新青安所得50萬元以下申貸人數年減47% UDN",
+      "image_url": null,
+      "category": "房貸金融",
+      "region": "全台灣",
+      "keywords": [
+        "新青安"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 61,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "UDN",
+          "published_at": "2026-12-09T04:31:19.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTms5MGtYWkhXWnNoNFpuNGxfWXRGOWtfR3hnTmxMQU9TOE9PRm1XOTRfT25HcHp0RXpyTnM3U3gyMFZSanlhb2JHUTNyTzI2ZExlQ1lB0gFWQVVfeXFMTkFOazkwa1haSFdac2g0Wm40bF9ZdEY5a19HeGdObExBT1M4T09GbVc5NF9PbkdwenRFenJOczdTeDIwVlJqeWFvYkdRM3JPMjZkTGVDWUE?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTms5MGtYWkhXWnNoNFpuNGxfWXRGOWtfR3hnTmxMQU9TOE9PRm1XOTRfT25HcHp0RXpyTnM3U3gyMFZSanlhb2JHUTNyTzI2ZExlQ1lB0gFWQVVfeXFMTkFOazkwa1haSFdac2g0Wm40bF9ZdEY5a19HeGdObExBT1M4T09GbVc5NF9PbkdwenRFenJOczdTeDIwVlJqeWFvYkdRM3JPMjZkTGVDWUE?oc=5"
+        },
+        {
+          "source": "經濟日報",
+          "published_at": "2026-12-09T02:29:41.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwTE5EcHQ2QnAwcHZYS0JIdks2Q2FPYkJlWUxOZjRhMmV3YzFhQmZCTGlydi1faFVnNDM2UzNsYksxZ20tb054bU5wd3JXTWZLMmhyejVpX0N6YzJ4OXJtSTNQX3BnOXZaNFlNbzd3QzhfYUd1T3BUQzFUamfSAV9BVV95cUxOckVGRFJ3Vld2YjFCRURyUHNlMTNjUmxLaTQ3QmF1Smtjc3BwdEo5S01QUWlZVlAzMHhqZUxDcFZqZlE4V1M2WDJUSnR3VzBKZmlfOEQ4LW1JWmcwWjVndw?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwTE5EcHQ2QnAwcHZYS0JIdks2Q2FPYkJlWUxOZjRhMmV3YzFhQmZCTGlydi1faFVnNDM2UzNsYksxZ20tb054bU5wd3JXTWZLMmhyejVpX0N6YzJ4OXJtSTNQX3BnOXZaNFlNbzd3QzhfYUd1T3BUQzFUamfSAV9BVV95cUxOckVGRFJ3Vld2YjFCRURyUHNlMTNjUmxLaTQ3QmF1Smtjc3BwdEo5S01QUWlZVlAzMHhqZUxDcFZqZlE4V1M2WDJUSnR3VzBKZmlfOEQ4LW1JWmcwWjVndw?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-09",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5BTms5MGtYWkhXWnNoNFpuNGxfWXRGOWtfR3hnTmxMQU9TOE9PRm1XOTRfT25HcHp0RXpyTnM3U3gyMFZSanlhb2JHUTNyTzI2ZExlQ1lB0gFWQVVfeXFMTkFOazkwa1haSFdac2g0Wm40bF9ZdEY5a19HeGdObExBT1M4T09GbVc5NF9PbkdwenRFenJOczdTeDIwVlJqeWFvYkdRM3JPMjZkTGVDWUE?oc=5",
+      "summary": "排富還是排窮？新青安所得50萬元以下申貸人數年減47% UDN"
+    },
+    {
+      "id": "617fd46e28b60072",
+      "source": "台灣好新聞",
+      "title": "選舉過後 台灣房市仍看央行臉色",
+      "published_at": "2026-12-09T03:02:10.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYlFZeVpHSDVYUk43SXAxMlBSNmt3eDBWTmc4WFh0NVQ3Rld5UmM3YldQVmFidWtSSmNmYjlXQ3pUc2I3SzBJUmpMU1BXbWdMbDFoSzRtWUlRNXdjY3Vsd25iTGpkd3hBY2dkWXNpd3ZGUGF6T2ZvOWZIZTVaZnJlNmR2LU5tbDB6WUFRaUo2TnVGNFNQc3V1MjFidWlta2dPajBhVmlPMEhKazRUNW9mNEVwaWRadHRCdjFzQTRWZjYxaUlVUlUwcU5yaXlRMnlSWjQzY1FXS3IwVVJrUkRVT08yTm93NG5GX0JhY0kxOGVXSThSNTgzSEd5Zw?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYlFZeVpHSDVYUk43SXAxMlBSNmt3eDBWTmc4WFh0NVQ3Rld5UmM3YldQVmFidWtSSmNmYjlXQ3pUc2I3SzBJUmpMU1BXbWdMbDFoSzRtWUlRNXdjY3Vsd25iTGpkd3hBY2dkWXNpd3ZGUGF6T2ZvOWZIZTVaZnJlNmR2LU5tbDB6WUFRaUo2TnVGNFNQc3V1MjFidWlta2dPajBhVmlPMEhKazRUNW9mNEVwaWRadHRCdjFzQTRWZjYxaUlVUlUwcU5yaXlRMnlSWjQzY1FXS3IwVVJrUkRVT08yTm93NG5GX0JhY0kxOGVXSThSNTgzSEd5Zw?oc=5",
+      "excerpt": "選舉過後 台灣房市仍看央行臉色 台灣好新聞",
+      "image_url": null,
+      "category": "房貸金融",
+      "region": "全台灣",
+      "keywords": [
+        "房市",
+        "央行"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 60,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "台灣好新聞",
+          "published_at": "2026-12-09T03:02:10.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYlFZeVpHSDVYUk43SXAxMlBSNmt3eDBWTmc4WFh0NVQ3Rld5UmM3YldQVmFidWtSSmNmYjlXQ3pUc2I3SzBJUmpMU1BXbWdMbDFoSzRtWUlRNXdjY3Vsd25iTGpkd3hBY2dkWXNpd3ZGUGF6T2ZvOWZIZTVaZnJlNmR2LU5tbDB6WUFRaUo2TnVGNFNQc3V1MjFidWlta2dPajBhVmlPMEhKazRUNW9mNEVwaWRadHRCdjFzQTRWZjYxaUlVUlUwcU5yaXlRMnlSWjQzY1FXS3IwVVJrUkRVT08yTm93NG5GX0JhY0kxOGVXSThSNTgzSEd5Zw?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYlFZeVpHSDVYUk43SXAxMlBSNmt3eDBWTmc4WFh0NVQ3Rld5UmM3YldQVmFidWtSSmNmYjlXQ3pUc2I3SzBJUmpMU1BXbWdMbDFoSzRtWUlRNXdjY3Vsd25iTGpkd3hBY2dkWXNpd3ZGUGF6T2ZvOWZIZTVaZnJlNmR2LU5tbDB6WUFRaUo2TnVGNFNQc3V1MjFidWlta2dPajBhVmlPMEhKazRUNW9mNEVwaWRadHRCdjFzQTRWZjYxaUlVUlUwcU5yaXlRMnlSWjQzY1FXS3IwVVJrUkRVT08yTm93NG5GX0JhY0kxOGVXSThSNTgzSEd5Zw?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-09",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNYlFZeVpHSDVYUk43SXAxMlBSNmt3eDBWTmc4WFh0NVQ3Rld5UmM3YldQVmFidWtSSmNmYjlXQ3pUc2I3SzBJUmpMU1BXbWdMbDFoSzRtWUlRNXdjY3Vsd25iTGpkd3hBY2dkWXNpd3ZGUGF6T2ZvOWZIZTVaZnJlNmR2LU5tbDB6WUFRaUo2TnVGNFNQc3V1MjFidWlta2dPajBhVmlPMEhKazRUNW9mNEVwaWRadHRCdjFzQTRWZjYxaUlVUlUwcU5yaXlRMnlSWjQzY1FXS3IwVVJrUkRVT08yTm93NG5GX0JhY0kxOGVXSThSNTgzSEd5Zw?oc=5",
+      "summary": "選舉過後 台灣房市仍看央行臉色 台灣好新聞"
+    },
+    {
+      "id": "2f6d879cc398c31b",
+      "source": "好房網News",
+      "title": "2027新青安斷頭10大重災區出爐！龜山待售破4千奪冠：三方殺價潮開打",
+      "published_at": "2026-12-09T01:44:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DWlhndzNWUTZ2TzZLU016cmVhaWYxVWZIbFZaMnJnN2lxWFQ3SlJNT3dWUDBrTnlpMUpqQXNxdTV5dDA0cVBxWEZqUXB1SGV1ZXZsMEZUZC04WDFfd1ZoVzBlUFNfUUpGU3ZaN1dIUlrSAXBBVV95cUxPQ1pYZ3czVlE2dk82S1NNenJlYWlmMVVmSGxWWjJyZzdpcVhUN0pSTU93VlAwa055aTFKakFzcXU1eXQwNHFQcVhGalFwdUhldWV2bDBGVGQtOFgxX3dWaFcwZVBTX1FKRlN2WjdXSFJa?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DWlhndzNWUTZ2TzZLU016cmVhaWYxVWZIbFZaMnJnN2lxWFQ3SlJNT3dWUDBrTnlpMUpqQXNxdTV5dDA0cVBxWEZqUXB1SGV1ZXZsMEZUZC04WDFfd1ZoVzBlUFNfUUpGU3ZaN1dIUlrSAXBBVV95cUxPQ1pYZ3czVlE2dk82S1NNenJlYWlmMVVmSGxWWjJyZzdpcVhUN0pSTU93VlAwa055aTFKakFzcXU1eXQwNHFQcVhGalFwdUhldWV2bDBGVGQtOFgxX3dWaFcwZVBTX1FKRlN2WjdXSFJa?oc=5",
+      "excerpt": "2027新青安斷頭10大重災區出爐！龜山待售破4千奪冠：三方殺價潮開打 好房網News",
+      "image_url": null,
+      "category": "房貸金融",
+      "region": "全台灣",
+      "keywords": [
+        "新青安"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 58,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "好房網News",
+          "published_at": "2026-12-09T01:44:00.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DWlhndzNWUTZ2TzZLU016cmVhaWYxVWZIbFZaMnJnN2lxWFQ3SlJNT3dWUDBrTnlpMUpqQXNxdTV5dDA0cVBxWEZqUXB1SGV1ZXZsMEZUZC04WDFfd1ZoVzBlUFNfUUpGU3ZaN1dIUlrSAXBBVV95cUxPQ1pYZ3czVlE2dk82S1NNenJlYWlmMVVmSGxWWjJyZzdpcVhUN0pSTU93VlAwa055aTFKakFzcXU1eXQwNHFQcVhGalFwdUhldWV2bDBGVGQtOFgxX3dWaFcwZVBTX1FKRlN2WjdXSFJa?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DWlhndzNWUTZ2TzZLU016cmVhaWYxVWZIbFZaMnJnN2lxWFQ3SlJNT3dWUDBrTnlpMUpqQXNxdTV5dDA0cVBxWEZqUXB1SGV1ZXZsMEZUZC04WDFfd1ZoVzBlUFNfUUpGU3ZaN1dIUlrSAXBBVV95cUxPQ1pYZ3czVlE2dk82S1NNenJlYWlmMVVmSGxWWjJyZzdpcVhUN0pSTU93VlAwa055aTFKakFzcXU1eXQwNHFQcVhGalFwdUhldWV2bDBGVGQtOFgxX3dWaFcwZVBTX1FKRlN2WjdXSFJa?oc=5"
+        },
+        {
+          "source": "udn房地產",
+          "published_at": "2026-12-09T00:26:53.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVXFsR0J1MXlSd0gxalNMa1lZeXB4ZTROR0d6bHczWVh6REw0MWc5TVVJUTRtUlZmQnNISVphZ01BZHlGRG9FUjdIVzZ4WWEycHY1cG42OW8wa2Qz0gFiQVVfeXFMUHRVVmNCbmIxM2tYN1FBVGFLZl83dTdGUXhWOXlUOW9lRzI5Qzd6RUJZRzhrbWRCaGcxNFBuN3VidUJwRWtiNHBiN1c3Z1JzWFZQWld5R2s1MEpXQVJtRzBORFE?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mVXFsR0J1MXlSd0gxalNMa1lZeXB4ZTROR0d6bHczWVh6REw0MWc5TVVJUTRtUlZmQnNISVphZ01BZHlGRG9FUjdIVzZ4WWEycHY1cG42OW8wa2Qz0gFiQVVfeXFMUHRVVmNCbmIxM2tYN1FBVGFLZl83dTdGUXhWOXlUOW9lRzI5Qzd6RUJZRzhrbWRCaGcxNFBuN3VidUJwRWtiNHBiN1c3Z1JzWFZQWld5R2s1MEpXQVJtRzBORFE?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-09",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9DWlhndzNWUTZ2TzZLU016cmVhaWYxVWZIbFZaMnJnN2lxWFQ3SlJNT3dWUDBrTnlpMUpqQXNxdTV5dDA0cVBxWEZqUXB1SGV1ZXZsMEZUZC04WDFfd1ZoVzBlUFNfUUpGU3ZaN1dIUlrSAXBBVV95cUxPQ1pYZ3czVlE2dk82S1NNenJlYWlmMVVmSGxWWjJyZzdpcVhUN0pSTU93VlAwa055aTFKakFzcXU1eXQwNHFQcVhGalFwdUhldWV2bDBGVGQtOFgxX3dWaFcwZVBTX1FKRlN2WjdXSFJa?oc=5",
+      "summary": "2027新青安斷頭10大重災區出爐！龜山待售破4千奪冠：三方殺價潮開打 好房網News"
+    },
+    {
+      "id": "f7baf3cfef429f18",
+      "source": "好房網News",
+      "title": "連兩年跌破房市榮枯線 業界轟「重股壓房」籲政府檢討政策",
+      "published_at": "2026-12-09T00:45:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XVGtuRTlsWWVnVFJ2ZXl4NFhfaWRlMW9GSDBzU0VrUXlpLWJyRXE0YVFTSl9xY00xVXBPdVlCNFA4SGliRU0yMl9mUlJEakZYdExCUkRVM19sTEpLcl8wMzZSV1R6T0xnVlNaREF0SmjSAXBBVV95cUxOV1RrbkU5bFllZ1RSdmV5eDRYX2lkZTFvRkgwc1NFa1F5aS1ickVxNGFRU0pfcWNNMVVwT3VZQjRQOEhpYkVNMjJfZlJSRGpGWHRMQlJEVTNfbExKS3JfMDM2UldUek9MZ1ZTWkRBdEpo?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XVGtuRTlsWWVnVFJ2ZXl4NFhfaWRlMW9GSDBzU0VrUXlpLWJyRXE0YVFTSl9xY00xVXBPdVlCNFA4SGliRU0yMl9mUlJEakZYdExCUkRVM19sTEpLcl8wMzZSV1R6T0xnVlNaREF0SmjSAXBBVV95cUxOV1RrbkU5bFllZ1RSdmV5eDRYX2lkZTFvRkgwc1NFa1F5aS1ickVxNGFRU0pfcWNNMVVwT3VZQjRQOEhpYkVNMjJfZlJSRGpGWHRMQlJEVTNfbExKS3JfMDM2UldUek9MZ1ZTWkRBdEpo?oc=5",
+      "excerpt": "連兩年跌破房市榮枯線 業界轟「重股壓房」籲政府檢討政策 好房網News",
+      "image_url": null,
+      "category": "政策法規",
+      "region": "全台灣",
+      "keywords": [
+        "房市"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 58,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "好房網News",
+          "published_at": "2026-12-09T00:45:00.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XVGtuRTlsWWVnVFJ2ZXl4NFhfaWRlMW9GSDBzU0VrUXlpLWJyRXE0YVFTSl9xY00xVXBPdVlCNFA4SGliRU0yMl9mUlJEakZYdExCUkRVM19sTEpLcl8wMzZSV1R6T0xnVlNaREF0SmjSAXBBVV95cUxOV1RrbkU5bFllZ1RSdmV5eDRYX2lkZTFvRkgwc1NFa1F5aS1ickVxNGFRU0pfcWNNMVVwT3VZQjRQOEhpYkVNMjJfZlJSRGpGWHRMQlJEVTNfbExKS3JfMDM2UldUek9MZ1ZTWkRBdEpo?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XVGtuRTlsWWVnVFJ2ZXl4NFhfaWRlMW9GSDBzU0VrUXlpLWJyRXE0YVFTSl9xY00xVXBPdVlCNFA4SGliRU0yMl9mUlJEakZYdExCUkRVM19sTEpLcl8wMzZSV1R6T0xnVlNaREF0SmjSAXBBVV95cUxOV1RrbkU5bFllZ1RSdmV5eDRYX2lkZTFvRkgwc1NFa1F5aS1ickVxNGFRU0pfcWNNMVVwT3VZQjRQOEhpYkVNMjJfZlJSRGpGWHRMQlJEVTNfbExKS3JfMDM2UldUek9MZ1ZTWkRBdEpo?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-09",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XVGtuRTlsWWVnVFJ2ZXl4NFhfaWRlMW9GSDBzU0VrUXlpLWJyRXE0YVFTSl9xY00xVXBPdVlCNFA4SGliRU0yMl9mUlJEakZYdExCUkRVM19sTEpLcl8wMzZSV1R6T0xnVlNaREF0SmjSAXBBVV95cUxOV1RrbkU5bFllZ1RSdmV5eDRYX2lkZTFvRkgwc1NFa1F5aS1ickVxNGFRU0pfcWNNMVVwT3VZQjRQOEhpYkVNMjJfZlJSRGpGWHRMQlJEVTNfbExKS3JfMDM2UldUek9MZ1ZTWkRBdEpo?oc=5",
+      "summary": "連兩年跌破房市榮枯線 業界轟「重股壓房」籲政府檢討政策 好房網News"
+    },
+    {
+      "id": "cf29ac16a95c50a0",
+      "source": "udn 女子漾",
+      "title": "【不動產稅務與傳承筆記 1】剛分回都更、重劃新房就賣，真的要繳45%重稅？4,000萬房產，房地合一稅竟可能只要37.5萬！",
+      "published_at": "2026-12-08T23:30:06.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTk5GZlR4V2RxQ3NlRGV6a1N1T1htTVJSZXJVdXZHUjZOcENtOEZuYnhPSnNxRnZfVXVLVzRPZ1ZsOXBuekpLMkgwNXNlMUQzelBhd3p2OTliamg3UlluSE1n0gFiQVVfeXFMUGxOTkZmVHhXZHFDc2VEZXprU3VPWG1NUlJlclV1dkdSNk5wQ204Rm5ieE9Kc3FGdl9VdUtXNE9nVmw5cG56SksySDA1c2UxRDN6UGF3enY5OWJqaDdSWW5ITWc?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTk5GZlR4V2RxQ3NlRGV6a1N1T1htTVJSZXJVdXZHUjZOcENtOEZuYnhPSnNxRnZfVXVLVzRPZ1ZsOXBuekpLMkgwNXNlMUQzelBhd3p2OTliamg3UlluSE1n0gFiQVVfeXFMUGxOTkZmVHhXZHFDc2VEZXprU3VPWG1NUlJlclV1dkdSNk5wQ204Rm5ieE9Kc3FGdl9VdUtXNE9nVmw5cG56SksySDA1c2UxRDN6UGF3enY5OWJqaDdSWW5ITWc?oc=5",
+      "excerpt": "【不動產稅務與傳承筆記 1】剛分回都更、重劃新房就賣，真的要繳45%重稅？4,000萬房產，房地合一稅竟可能只要37.5萬！ udn 女子漾",
+      "image_url": null,
+      "category": "稅務",
+      "region": "全台灣",
+      "keywords": [],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 56,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "udn 女子漾",
+          "published_at": "2026-12-08T23:30:06.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTk5GZlR4V2RxQ3NlRGV6a1N1T1htTVJSZXJVdXZHUjZOcENtOEZuYnhPSnNxRnZfVXVLVzRPZ1ZsOXBuekpLMkgwNXNlMUQzelBhd3p2OTliamg3UlluSE1n0gFiQVVfeXFMUGxOTkZmVHhXZHFDc2VEZXprU3VPWG1NUlJlclV1dkdSNk5wQ204Rm5ieE9Kc3FGdl9VdUtXNE9nVmw5cG56SksySDA1c2UxRDN6UGF3enY5OWJqaDdSWW5ITWc?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTk5GZlR4V2RxQ3NlRGV6a1N1T1htTVJSZXJVdXZHUjZOcENtOEZuYnhPSnNxRnZfVXVLVzRPZ1ZsOXBuekpLMkgwNXNlMUQzelBhd3p2OTliamg3UlluSE1n0gFiQVVfeXFMUGxOTkZmVHhXZHFDc2VEZXprU3VPWG1NUlJlclV1dkdSNk5wQ204Rm5ieE9Kc3FGdl9VdUtXNE9nVmw5cG56SksySDA1c2UxRDN6UGF3enY5OWJqaDdSWW5ITWc?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-08",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsTk5GZlR4V2RxQ3NlRGV6a1N1T1htTVJSZXJVdXZHUjZOcENtOEZuYnhPSnNxRnZfVXVLVzRPZ1ZsOXBuekpLMkgwNXNlMUQzelBhd3p2OTliamg3UlluSE1n0gFiQVVfeXFMUGxOTkZmVHhXZHFDc2VEZXprU3VPWG1NUlJlclV1dkdSNk5wQ204Rm5ieE9Kc3FGdl9VdUtXNE9nVmw5cG56SksySDA1c2UxRDN6UGF3enY5OWJqaDdSWW5ITWc?oc=5",
+      "summary": "【不動產稅務與傳承筆記 1】剛分回都更、重劃新房就賣，真的要繳45%重稅？4,000萬房產，房地合一稅竟可能只要37.5萬！ udn 女子漾"
+    },
+    {
+      "id": "5a8b3919fbf450c0",
+      "source": "自由時報",
+      "title": "說好幫年輕人喊假的！新青安審核變嚴 「這群人」首當其衝腰斬近半",
+      "published_at": "2026-12-08T15:45:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MYVR3UGV4VXVTZElIODR1cUowUGtFS3podDdCSEFxbnVJYURjci1wQjdLaU1oQkl4RnZmRHJZaExvSjRucXlXOFRId29PNGlD?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MYVR3UGV4VXVTZElIODR1cUowUGtFS3podDdCSEFxbnVJYURjci1wQjdLaU1oQkl4RnZmRHJZaExvSjRucXlXOFRId29PNGlD?oc=5",
+      "excerpt": "說好幫年輕人喊假的！新青安審核變嚴 「這群人」首當其衝腰斬近半 自由時報",
+      "image_url": null,
+      "category": "房貸金融",
+      "region": "全台灣",
+      "keywords": [
+        "新青安"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 55,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "自由時報",
+          "published_at": "2026-12-08T15:45:00.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MYVR3UGV4VXVTZElIODR1cUowUGtFS3podDdCSEFxbnVJYURjci1wQjdLaU1oQkl4RnZmRHJZaExvSjRucXlXOFRId29PNGlD?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MYVR3UGV4VXVTZElIODR1cUowUGtFS3podDdCSEFxbnVJYURjci1wQjdLaU1oQkl4RnZmRHJZaExvSjRucXlXOFRId29PNGlD?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-08",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5MYVR3UGV4VXVTZElIODR1cUowUGtFS3podDdCSEFxbnVJYURjci1wQjdLaU1oQkl4RnZmRHJZaExvSjRucXlXOFRId29PNGlD?oc=5",
+      "summary": "說好幫年輕人喊假的！新青安審核變嚴 「這群人」首當其衝腰斬近半 自由時報"
+    },
+    {
+      "id": "8a5fca7e98d521cc",
+      "source": "LIFE 生活網",
+      "title": "新青安熱潮消退 全台結婚對數持續下跌",
+      "published_at": "2026-12-08T10:56:05.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZ3BFUzdfckl3QnZtZkN0S2hQY1dzSE1PV0Z1UjloWWlac21FNTdONkI1d0VmT3Z1cFBZQjJOWkltOG0wb0diVUdpRDFOa3lwRGJkNWtuVWwzNXpweG5uQTBLWm9EemZaLTZCM3NGcG14Yk5qM3Jwa2Y0ZTF1bmg3SU9JRm0xaWFjN1R6ZUlYVG9CYVFVWlNHMEZfNkNKSERNRTVTNFdScnIzZUdFei1TU3lXc3ZKMFRmWEJmZFpYQkpyYktiSlNGZ3FGdkVoN1FhRlZuTC1hX1BaQVF2NzFZYV9rT3RUanJlallsRnFqeTlTQ1l4cGNJQTl5eTF2czdtb0p1NW4zSU9Ya2RoS3dKWmsxNHY?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZ3BFUzdfckl3QnZtZkN0S2hQY1dzSE1PV0Z1UjloWWlac21FNTdONkI1d0VmT3Z1cFBZQjJOWkltOG0wb0diVUdpRDFOa3lwRGJkNWtuVWwzNXpweG5uQTBLWm9EemZaLTZCM3NGcG14Yk5qM3Jwa2Y0ZTF1bmg3SU9JRm0xaWFjN1R6ZUlYVG9CYVFVWlNHMEZfNkNKSERNRTVTNFdScnIzZUdFei1TU3lXc3ZKMFRmWEJmZFpYQkpyYktiSlNGZ3FGdkVoN1FhRlZuTC1hX1BaQVF2NzFZYV9rT3RUanJlallsRnFqeTlTQ1l4cGNJQTl5eTF2czdtb0p1NW4zSU9Ya2RoS3dKWmsxNHY?oc=5",
+      "excerpt": "新青安熱潮消退 全台結婚對數持續下跌 LIFE 生活網",
+      "image_url": null,
+      "category": "房貸金融",
+      "region": "全台灣",
+      "keywords": [
+        "新青安"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 55,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "LIFE 生活網",
+          "published_at": "2026-12-08T10:56:05.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZ3BFUzdfckl3QnZtZkN0S2hQY1dzSE1PV0Z1UjloWWlac21FNTdONkI1d0VmT3Z1cFBZQjJOWkltOG0wb0diVUdpRDFOa3lwRGJkNWtuVWwzNXpweG5uQTBLWm9EemZaLTZCM3NGcG14Yk5qM3Jwa2Y0ZTF1bmg3SU9JRm0xaWFjN1R6ZUlYVG9CYVFVWlNHMEZfNkNKSERNRTVTNFdScnIzZUdFei1TU3lXc3ZKMFRmWEJmZFpYQkpyYktiSlNGZ3FGdkVoN1FhRlZuTC1hX1BaQVF2NzFZYV9rT3RUanJlallsRnFqeTlTQ1l4cGNJQTl5eTF2czdtb0p1NW4zSU9Ya2RoS3dKWmsxNHY?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZ3BFUzdfckl3QnZtZkN0S2hQY1dzSE1PV0Z1UjloWWlac21FNTdONkI1d0VmT3Z1cFBZQjJOWkltOG0wb0diVUdpRDFOa3lwRGJkNWtuVWwzNXpweG5uQTBLWm9EemZaLTZCM3NGcG14Yk5qM3Jwa2Y0ZTF1bmg3SU9JRm0xaWFjN1R6ZUlYVG9CYVFVWlNHMEZfNkNKSERNRTVTNFdScnIzZUdFei1TU3lXc3ZKMFRmWEJmZFpYQkpyYktiSlNGZ3FGdkVoN1FhRlZuTC1hX1BaQVF2NzFZYV9rT3RUanJlallsRnFqeTlTQ1l4cGNJQTl5eTF2czdtb0p1NW4zSU9Ya2RoS3dKWmsxNHY?oc=5"
+        },
+        {
+          "source": "理財周刊",
+          "published_at": "2026-12-08T08:19:02.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lQWJ1d2t5M3cwX3VXd2Y0UG5EM0I4eER0Q0k5TVllVVZ3Z0dwVk5VTi1NMWgtSzRPZEc0eXhhZkpUZ3EwTXNycHR6X1RnVU0zM3JmeXFGUUFJZkI4dmhZdy1raUhNUlBSZTFWYkJmWWQ?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lQWJ1d2t5M3cwX3VXd2Y0UG5EM0I4eER0Q0k5TVllVVZ3Z0dwVk5VTi1NMWgtSzRPZEc0eXhhZkpUZ3EwTXNycHR6X1RnVU0zM3JmeXFGUUFJZkI4dmhZdy1raUhNUlBSZTFWYkJmWWQ?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-08",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZ3BFUzdfckl3QnZtZkN0S2hQY1dzSE1PV0Z1UjloWWlac21FNTdONkI1d0VmT3Z1cFBZQjJOWkltOG0wb0diVUdpRDFOa3lwRGJkNWtuVWwzNXpweG5uQTBLWm9EemZaLTZCM3NGcG14Yk5qM3Jwa2Y0ZTF1bmg3SU9JRm0xaWFjN1R6ZUlYVG9CYVFVWlNHMEZfNkNKSERNRTVTNFdScnIzZUdFei1TU3lXc3ZKMFRmWEJmZFpYQkpyYktiSlNGZ3FGdkVoN1FhRlZuTC1hX1BaQVF2NzFZYV9rT3RUanJlallsRnFqeTlTQ1l4cGNJQTl5eTF2czdtb0p1NW4zSU9Ya2RoS3dKWmsxNHY?oc=5",
+      "summary": "新青安熱潮消退 全台結婚對數持續下跌 LIFE 生活網"
+    },
+    {
+      "id": "f6dd72377ecfa3bd",
+      "source": "BigGo 財經",
+      "title": "新青安審核轉嚴 年收50萬以下申貸件數一年掉47%",
+      "published_at": "2026-12-08T10:05:00.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zcWJkUTVjdDhtRHRnNFVrWGJGekd6dTZhbk50M1YzSHNtWGdVZUdzZExKQjkwR1ZTUDFMeDA2LU1TbFVjS3hFeGg5dXEtdWxkVjNMblVmQTlReHM0ckI1MUhMblpJRzhEc3RyZVlXbnkwSk0xRE1mMi13?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zcWJkUTVjdDhtRHRnNFVrWGJGekd6dTZhbk50M1YzSHNtWGdVZUdzZExKQjkwR1ZTUDFMeDA2LU1TbFVjS3hFeGg5dXEtdWxkVjNMblVmQTlReHM0ckI1MUhMblpJRzhEc3RyZVlXbnkwSk0xRE1mMi13?oc=5",
+      "excerpt": "新青安審核轉嚴 年收50萬以下申貸件數一年掉47% BigGo 財經",
+      "image_url": null,
+      "category": "房貸金融",
+      "region": "全台灣",
+      "keywords": [
+        "新青安"
+      ],
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
+      "importance_score": 55,
+      "fetch_status": "google_news_redirect",
+      "sources": [
+        {
+          "source": "BigGo 財經",
+          "published_at": "2026-12-08T10:05:00.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zcWJkUTVjdDhtRHRnNFVrWGJGekd6dTZhbk50M1YzSHNtWGdVZUdzZExKQjkwR1ZTUDFMeDA2LU1TbFVjS3hFeGg5dXEtdWxkVjNMblVmQTlReHM0ckI1MUhMblpJRzhEc3RyZVlXbnkwSk0xRE1mMi13?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zcWJkUTVjdDhtRHRnNFVrWGJGekd6dTZhbk50M1YzSHNtWGdVZUdzZExKQjkwR1ZTUDFMeDA2LU1TbFVjS3hFeGg5dXEtdWxkVjNMblVmQTlReHM0ckI1MUhMblpJRzhEc3RyZVlXbnkwSk0xRE1mMi13?oc=5"
+        }
+      ],
+      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
+      "publishedAt": "2026-12-08",
+      "relativeTime": "72小時內",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0zcWJkUTVjdDhtRHRnNFVrWGJGekd6dTZhbk50M1YzSHNtWGdVZUdzZExKQjkwR1ZTUDFMeDA2LU1TbFVjS3hFeGg5dXEtdWxkVjNMblVmQTlReHM0ckI1MUhMblpJRzhEc3RyZVlXbnkwSk0xRE1mMi13?oc=5",
+      "summary": "新青安審核轉嚴 年收50萬以下申貸件數一年掉47% BigGo 財經"
+    },
+    {
+      "id": "f75e0c2527bc5c72",
+      "source": "都更全都通",
+      "title": "房貸難申請！新青安後期審核趨嚴 年所得50萬以下申貸量縮最顯著",
+      "published_at": "2026-12-08T09:50:21.000Z",
+      "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaWlPal85N2FRYkxqakJQaWVDV1JqdF9iLW9NMFF3QXFKdmlwQ2dCRXNUTmJyRUdscEZVUUF3aWlTN3ZiYXoyNmZ2dEZNbTZPd1NBdkFreVVoUWV2OEh1UA?oc=5",
+      "google_news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaWlPal85N2FRYkxqakJQaWVDV1JqdF9iLW9NMFF3QXFKdmlwQ2dCRXNUTmJyRUdscEZVUUF3aWlTN3ZiYXoyNmZ2dEZNbTZPd1NBdkFreVVoUWV2OEh1UA?oc=5",
+      "excerpt": "房貸難申請！新青安後期審核趨嚴 年所得50萬以下申貸量縮最顯著 都更全都通",
       "image_url": null,
       "category": "房貸金融",
       "region": "全台灣",
       "keywords": [
         "房貸",
-        "央行"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 61,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "PChome Online 新聞",
-          "published_at": "2026-12-07T00:43:26.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmZEei11V29xeWtpZWE1TTREVng3T0FtUlRpeENMLUxuSjA5eFYxREVLLXQ0TEp1Q0cwajVnMFVIWFhCc0hqd20wY0lnTFRxb09NU0JvRzJ4QmJlNjRZaWFoenQySjhRY09wSjREczd2VzBITXBIbjNENmRodXVyY1RxT0tPRExD?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmZEei11V29xeWtpZWE1TTREVng3T0FtUlRpeENMLUxuSjA5eFYxREVLLXQ0TEp1Q0cwajVnMFVIWFhCc0hqd20wY0lnTFRxb09NU0JvRzJ4QmJlNjRZaWFoenQySjhRY09wSjREczd2VzBITXBIbjNENmRodXVyY1RxT0tPRExD?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-07",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmZEei11V29xeWtpZWE1TTREVng3T0FtUlRpeENMLUxuSjA5eFYxREVLLXQ0TEp1Q0cwajVnMFVIWFhCc0hqd20wY0lnTFRxb09NU0JvRzJ4QmJlNjRZaWFoenQySjhRY09wSjREczd2VzBITXBIbjNENmRodXVyY1RxT0tPRExD?oc=5",
-      "summary": "央行12月升息預期升溫！半碼升息牽動房貸成本金融業看法仍有分歧- 生活新聞 PChome Online 新聞"
-    },
-    {
-      "id": "33d753fd6c8f055a",
-      "source": "好房網News",
-      "title": "選後台北房市回歸平穩！政策利空出盡 專家點名2027年兩大變數",
-      "published_at": "2026-12-07T00:15:00.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRVNCWnhqblFhTGVzNlNvLTJLYS12Nkp4dF9xWTE3TWVpRnBpal83MlJJdkpaX1ljb2FNQjhZRm9aTlMtNnJ0blk0azBwVldZbU43VUwzS3p5RnZ1b3VxQkg0dEVCV0VENnZhUHJhd2rSAXBBVV95cUxNakVTQlp4am5RYUxlczZTby0yS2EtdjZKeHRfcVkxN01laUZwaWpfNzJSSXZKWl9ZY29hTUI4WUZvWk5TLTZydG5ZNGswcFZXWW1ON1VMM0t6eUZ2dW91cUJINHRFQldFRDZ2YVByYXdq?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRVNCWnhqblFhTGVzNlNvLTJLYS12Nkp4dF9xWTE3TWVpRnBpal83MlJJdkpaX1ljb2FNQjhZRm9aTlMtNnJ0blk0azBwVldZbU43VUwzS3p5RnZ1b3VxQkg0dEVCV0VENnZhUHJhd2rSAXBBVV95cUxNakVTQlp4am5RYUxlczZTby0yS2EtdjZKeHRfcVkxN01laUZwaWpfNzJSSXZKWl9ZY29hTUI4WUZvWk5TLTZydG5ZNGswcFZXWW1ON1VMM0t6eUZ2dW91cUJINHRFQldFRDZ2YVByYXdq?oc=5",
-      "excerpt": "選後台北房市回歸平穩！政策利空出盡 專家點名2027年兩大變數 好房網News",
-      "image_url": null,
-      "category": "政策法規",
-      "region": "全台灣",
-      "keywords": [
-        "房市"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 60,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "好房網News",
-          "published_at": "2026-12-07T00:15:00.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRVNCWnhqblFhTGVzNlNvLTJLYS12Nkp4dF9xWTE3TWVpRnBpal83MlJJdkpaX1ljb2FNQjhZRm9aTlMtNnJ0blk0azBwVldZbU43VUwzS3p5RnZ1b3VxQkg0dEVCV0VENnZhUHJhd2rSAXBBVV95cUxNakVTQlp4am5RYUxlczZTby0yS2EtdjZKeHRfcVkxN01laUZwaWpfNzJSSXZKWl9ZY29hTUI4WUZvWk5TLTZydG5ZNGswcFZXWW1ON1VMM0t6eUZ2dW91cUJINHRFQldFRDZ2YVByYXdq?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRVNCWnhqblFhTGVzNlNvLTJLYS12Nkp4dF9xWTE3TWVpRnBpal83MlJJdkpaX1ljb2FNQjhZRm9aTlMtNnJ0blk0azBwVldZbU43VUwzS3p5RnZ1b3VxQkg0dEVCV0VENnZhUHJhd2rSAXBBVV95cUxNakVTQlp4am5RYUxlczZTby0yS2EtdjZKeHRfcVkxN01laUZwaWpfNzJSSXZKWl9ZY29hTUI4WUZvWk5TLTZydG5ZNGswcFZXWW1ON1VMM0t6eUZ2dW91cUJINHRFQldFRDZ2YVByYXdq?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-07",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1qRVNCWnhqblFhTGVzNlNvLTJLYS12Nkp4dF9xWTE3TWVpRnBpal83MlJJdkpaX1ljb2FNQjhZRm9aTlMtNnJ0blk0azBwVldZbU43VUwzS3p5RnZ1b3VxQkg0dEVCV0VENnZhUHJhd2rSAXBBVV95cUxNakVTQlp4am5RYUxlczZTby0yS2EtdjZKeHRfcVkxN01laUZwaWpfNzJSSXZKWl9ZY29hTUI4WUZvWk5TLTZydG5ZNGswcFZXWW1ON1VMM0t6eUZ2dW91cUJINHRFQldFRDZ2YVByYXdq?oc=5",
-      "summary": "選後台北房市回歸平穩！政策利空出盡 專家點名2027年兩大變數 好房網News"
-    },
-    {
-      "id": "6d4219b73b71e8c9",
-      "source": "UDN",
-      "title": "賣房申報房地合一稅 虛列裝修費將補帶罰",
-      "published_at": "2026-12-06T17:40:07.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iUm1jb3NJWnpyVW54QVEyTWV5OE1saEs4eUo2Ny1PdjRZems4dGhWSWpWMUZfN2RiRzZmd0d6eGZHMTVLZy1kZlc3bG1GTlZk0gFWQVVfeXFMUHNRa21LN3lpY01XYk42TlpHaU5mbll1QlFYaE0zREQ2czRIM3dobXVBYmhyY1NXc0h4YzJrZnVEUTVpRW85THNwdDVlZlZCWkdXM0pReHc?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iUm1jb3NJWnpyVW54QVEyTWV5OE1saEs4eUo2Ny1PdjRZems4dGhWSWpWMUZfN2RiRzZmd0d6eGZHMTVLZy1kZlc3bG1GTlZk0gFWQVVfeXFMUHNRa21LN3lpY01XYk42TlpHaU5mbll1QlFYaE0zREQ2czRIM3dobXVBYmhyY1NXc0h4YzJrZnVEUTVpRW85THNwdDVlZlZCWkdXM0pReHc?oc=5",
-      "excerpt": "賣房申報房地合一稅 虛列裝修費將補帶罰 UDN",
-      "image_url": null,
-      "category": "稅務",
-      "region": "全台灣",
-      "keywords": [],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 55,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "UDN",
-          "published_at": "2026-12-06T17:40:07.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iUm1jb3NJWnpyVW54QVEyTWV5OE1saEs4eUo2Ny1PdjRZems4dGhWSWpWMUZfN2RiRzZmd0d6eGZHMTVLZy1kZlc3bG1GTlZk0gFWQVVfeXFMUHNRa21LN3lpY01XYk42TlpHaU5mbll1QlFYaE0zREQ2czRIM3dobXVBYmhyY1NXc0h4YzJrZnVEUTVpRW85THNwdDVlZlZCWkdXM0pReHc?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iUm1jb3NJWnpyVW54QVEyTWV5OE1saEs4eUo2Ny1PdjRZems4dGhWSWpWMUZfN2RiRzZmd0d6eGZHMTVLZy1kZlc3bG1GTlZk0gFWQVVfeXFMUHNRa21LN3lpY01XYk42TlpHaU5mbll1QlFYaE0zREQ2czRIM3dobXVBYmhyY1NXc0h4YzJrZnVEUTVpRW85THNwdDVlZlZCWkdXM0pReHc?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-06",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iUm1jb3NJWnpyVW54QVEyTWV5OE1saEs4eUo2Ny1PdjRZems4dGhWSWpWMUZfN2RiRzZmd0d6eGZHMTVLZy1kZlc3bG1GTlZk0gFWQVVfeXFMUHNRa21LN3lpY01XYk42TlpHaU5mbll1QlFYaE0zREQ2czRIM3dobXVBYmhyY1NXc0h4YzJrZnVEUTVpRW85THNwdDVlZlZCWkdXM0pReHc?oc=5",
-      "summary": "賣房申報房地合一稅 虛列裝修費將補帶罰 UDN"
-    },
-    {
-      "id": "aee660526ee60f5b",
-      "source": "三立新聞",
-      "title": "新聞幕後／新青安2.0排富？學者批「根本是劫貧濟富」：一開始就是錯誤",
-      "published_at": "2026-12-06T10:12:12.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSHdnamd6MWdYX2xGRFZFMlJieUVhX0tsTHpEdUVwMHlqVnZJeENwYWI5Nk9wdGFxVi1oaWF3VFZoQlczZDJmaNIBTEFVX3lxTE5BZ0Z6ZkZ6TzFEMllOaFFITWpPNzA1NUFTYjBRWWVqYUZYQlJkYXJEcmZLZS1TRmpSd1gwZGlyeVhGVFFiUV8tZVpfMDg?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSHdnamd6MWdYX2xGRFZFMlJieUVhX0tsTHpEdUVwMHlqVnZJeENwYWI5Nk9wdGFxVi1oaWF3VFZoQlczZDJmaNIBTEFVX3lxTE5BZ0Z6ZkZ6TzFEMllOaFFITWpPNzA1NUFTYjBRWWVqYUZYQlJkYXJEcmZLZS1TRmpSd1gwZGlyeVhGVFFiUV8tZVpfMDg?oc=5",
-      "excerpt": "新聞幕後／新青安2.0排富？學者批「根本是劫貧濟富」：一開始就是錯誤 三立新聞",
-      "image_url": null,
-      "category": "房貸金融",
-      "region": "全台灣",
-      "keywords": [
         "新青安"
       ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
+      "collected_at": "2026-12-09T08:44:16.815Z",
+      "refreshed_at": "2026-12-09T08:44:16.815Z",
+      "refresh_batch": "5091b2436253",
       "importance_score": 55,
       "fetch_status": "google_news_redirect",
       "sources": [
         {
-          "source": "三立新聞",
-          "published_at": "2026-12-06T10:12:12.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSHdnamd6MWdYX2xGRFZFMlJieUVhX0tsTHpEdUVwMHlqVnZJeENwYWI5Nk9wdGFxVi1oaWF3VFZoQlczZDJmaNIBTEFVX3lxTE5BZ0Z6ZkZ6TzFEMllOaFFITWpPNzA1NUFTYjBRWWVqYUZYQlJkYXJEcmZLZS1TRmpSd1gwZGlyeVhGVFFiUV8tZVpfMDg?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSHdnamd6MWdYX2xGRFZFMlJieUVhX0tsTHpEdUVwMHlqVnZJeENwYWI5Nk9wdGFxVi1oaWF3VFZoQlczZDJmaNIBTEFVX3lxTE5BZ0Z6ZkZ6TzFEMllOaFFITWpPNzA1NUFTYjBRWWVqYUZYQlJkYXJEcmZLZS1TRmpSd1gwZGlyeVhGVFFiUV8tZVpfMDg?oc=5"
+          "source": "都更全都通",
+          "published_at": "2026-12-08T09:50:21.000Z",
+          "original_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaWlPal85N2FRYkxqakJQaWVDV1JqdF9iLW9NMFF3QXFKdmlwQ2dCRXNUTmJyRUdscEZVUUF3aWlTN3ZiYXoyNmZ2dEZNbTZPd1NBdkFreVVoUWV2OEh1UA?oc=5",
+          "google_news_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaWlPal85N2FRYkxqakJQaWVDV1JqdF9iLW9NMFF3QXFKdmlwQ2dCRXNUTmJyRUdscEZVUUF3aWlTN3ZiYXoyNmZ2dEZNbTZPd1NBdkFreVVoUWV2OEh1UA?oc=5"
         }
       ],
       "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
       "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-08",
       "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTSHdnamd6MWdYX2xGRFZFMlJieUVhX0tsTHpEdUVwMHlqVnZJeENwYWI5Nk9wdGFxVi1oaWF3VFZoQlczZDJmaNIBTEFVX3lxTE5BZ0Z6ZkZ6TzFEMllOaFFITWpPNzA1NUFTYjBRWWVqYUZYQlJkYXJEcmZLZS1TRmpSd1gwZGlyeVhGVFFiUV8tZVpfMDg?oc=5",
-      "summary": "新聞幕後／新青安2.0排富？學者批「根本是劫貧濟富」：一開始就是錯誤 三立新聞"
-    },
-    {
-      "id": "67d4f2c3ba4f74e5",
-      "source": "LINE TODAY",
-      "title": "討論牆 | 防新青安炒作 立委促排富綁婚育",
-      "published_at": "2026-12-06T07:12:36.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XRVRsOWd5TUN6WGdpUEx4NkxCWjJ4X3RLVHE1ckdjV3ltVFZYNkRldEJNb05MeTEtajdXVXgwbzhXU3dMTzBBN0h0TzZyN0RVOUJvcTdBT01LY3RZdmFJaXJRdmQ?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XRVRsOWd5TUN6WGdpUEx4NkxCWjJ4X3RLVHE1ckdjV3ltVFZYNkRldEJNb05MeTEtajdXVXgwbzhXU3dMTzBBN0h0TzZyN0RVOUJvcTdBT01LY3RZdmFJaXJRdmQ?oc=5",
-      "excerpt": "討論牆 | 防新青安炒作 立委促排富綁婚育 LINE TODAY",
-      "image_url": null,
-      "category": "房貸金融",
-      "region": "全台灣",
-      "keywords": [
-        "新青安"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 55,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "LINE TODAY",
-          "published_at": "2026-12-06T07:12:36.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XRVRsOWd5TUN6WGdpUEx4NkxCWjJ4X3RLVHE1ckdjV3ltVFZYNkRldEJNb05MeTEtajdXVXgwbzhXU3dMTzBBN0h0TzZyN0RVOUJvcTdBT01LY3RZdmFJaXJRdmQ?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XRVRsOWd5TUN6WGdpUEx4NkxCWjJ4X3RLVHE1ckdjV3ltVFZYNkRldEJNb05MeTEtajdXVXgwbzhXU3dMTzBBN0h0TzZyN0RVOUJvcTdBT01LY3RZdmFJaXJRdmQ?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-06",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9XRVRsOWd5TUN6WGdpUEx4NkxCWjJ4X3RLVHE1ckdjV3ltVFZYNkRldEJNb05MeTEtajdXVXgwbzhXU3dMTzBBN0h0TzZyN0RVOUJvcTdBT01LY3RZdmFJaXJRdmQ?oc=5",
-      "summary": "討論牆 | 防新青安炒作 立委促排富綁婚育 LINE TODAY"
-    },
-    {
-      "id": "86231de6853744fe",
-      "source": "工商時報",
-      "title": "央行打房打不倒！雙北房市三大避風港曝光「這」區成最大黑馬- 房市",
-      "published_at": "2026-12-06T01:34:00.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KYlVPUnMtb1o1cUZCZC1Bbk9PN09zS2Q0U1JMOE1qNlBwOXhnTlh4YUxoR2ljRWpqNEk3WHYzMG9SMUZ2b1c4SEJmbXBaWDdEQjd6RnZwMGdRNW9lcGpZ?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KYlVPUnMtb1o1cUZCZC1Bbk9PN09zS2Q0U1JMOE1qNlBwOXhnTlh4YUxoR2ljRWpqNEk3WHYzMG9SMUZ2b1c4SEJmbXBaWDdEQjd6RnZwMGdRNW9lcGpZ?oc=5",
-      "excerpt": "央行打房打不倒！雙北房市三大避風港曝光「這」區成最大黑馬- 房市 工商時報",
-      "image_url": null,
-      "category": "房貸金融",
-      "region": "全台灣",
-      "keywords": [
-        "房市",
-        "央行"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 55,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "工商時報",
-          "published_at": "2026-12-06T01:34:00.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KYlVPUnMtb1o1cUZCZC1Bbk9PN09zS2Q0U1JMOE1qNlBwOXhnTlh4YUxoR2ljRWpqNEk3WHYzMG9SMUZ2b1c4SEJmbXBaWDdEQjd6RnZwMGdRNW9lcGpZ?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KYlVPUnMtb1o1cUZCZC1Bbk9PN09zS2Q0U1JMOE1qNlBwOXhnTlh4YUxoR2ljRWpqNEk3WHYzMG9SMUZ2b1c4SEJmbXBaWDdEQjd6RnZwMGdRNW9lcGpZ?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-06",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KYlVPUnMtb1o1cUZCZC1Bbk9PN09zS2Q0U1JMOE1qNlBwOXhnTlh4YUxoR2ljRWpqNEk3WHYzMG9SMUZ2b1c4SEJmbXBaWDdEQjd6RnZwMGdRNW9lcGpZ?oc=5",
-      "summary": "央行打房打不倒！雙北房市三大避風港曝光「這」區成最大黑馬- 房市 工商時報"
-    },
-    {
-      "id": "7d132b682b1105f2",
-      "source": "TEEPR 亮新聞",
-      "title": "「房地合一稅」上路10年！每4人1人賣房「沒稅可繳」，短線稅額首度跌破10億",
-      "published_at": "2026-12-06T01:28:46.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQVW9Sa0xkNHBUTnJaYXZfUFJKTHg4VmVXSDBIQ1pXMWlYX3VoOUZTT2tGTlFCWEF6aldxbkJJbGtVOV9IT1ZSUjNsZG81b3hUYWtvSjFLaWY5U0hzSHJOaW5uMGFER3hwV3Vhb0Z4bmJjNFFQcFd3QTJwYkc4MElMV2RFZmJsdUxkQ3dOVXRJaVl1X2NmS3Z5V2pmZ1dZRHdpdzhuLWlrREhzOHVyaUtVS0hQR2ZDamFrTTVMQl9jelYzYnhyUUdHc2pEaDhJeXoxQ1hxeVdaaU53UlZxSEhydTJBS2pKUEtIVzBwOU5SeHl1amVGR1BkSjhqUWNIR3JWd0lFNmRPYWZyaDJXUl80Yks3UzVfUXVEZm1lTTBjMnFjSTk3aGFDTkxSam9rS1l3X2xVWmltWGFrOWhvMEg0VUE4enJCdF9KWXhKSjRR?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQVW9Sa0xkNHBUTnJaYXZfUFJKTHg4VmVXSDBIQ1pXMWlYX3VoOUZTT2tGTlFCWEF6aldxbkJJbGtVOV9IT1ZSUjNsZG81b3hUYWtvSjFLaWY5U0hzSHJOaW5uMGFER3hwV3Vhb0Z4bmJjNFFQcFd3QTJwYkc4MElMV2RFZmJsdUxkQ3dOVXRJaVl1X2NmS3Z5V2pmZ1dZRHdpdzhuLWlrREhzOHVyaUtVS0hQR2ZDamFrTTVMQl9jelYzYnhyUUdHc2pEaDhJeXoxQ1hxeVdaaU53UlZxSEhydTJBS2pKUEtIVzBwOU5SeHl1amVGR1BkSjhqUWNIR3JWd0lFNmRPYWZyaDJXUl80Yks3UzVfUXVEZm1lTTBjMnFjSTk3aGFDTkxSam9rS1l3X2xVWmltWGFrOWhvMEg0VUE4enJCdF9KWXhKSjRR?oc=5",
-      "excerpt": "「房地合一稅」上路10年！每4人1人賣房「沒稅可繳」，短線稅額首度跌破10億 TEEPR 亮新聞",
-      "image_url": null,
-      "category": "稅務",
-      "region": "全台灣",
-      "keywords": [],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 55,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "TEEPR 亮新聞",
-          "published_at": "2026-12-06T01:28:46.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQVW9Sa0xkNHBUTnJaYXZfUFJKTHg4VmVXSDBIQ1pXMWlYX3VoOUZTT2tGTlFCWEF6aldxbkJJbGtVOV9IT1ZSUjNsZG81b3hUYWtvSjFLaWY5U0hzSHJOaW5uMGFER3hwV3Vhb0Z4bmJjNFFQcFd3QTJwYkc4MElMV2RFZmJsdUxkQ3dOVXRJaVl1X2NmS3Z5V2pmZ1dZRHdpdzhuLWlrREhzOHVyaUtVS0hQR2ZDamFrTTVMQl9jelYzYnhyUUdHc2pEaDhJeXoxQ1hxeVdaaU53UlZxSEhydTJBS2pKUEtIVzBwOU5SeHl1amVGR1BkSjhqUWNIR3JWd0lFNmRPYWZyaDJXUl80Yks3UzVfUXVEZm1lTTBjMnFjSTk3aGFDTkxSam9rS1l3X2xVWmltWGFrOWhvMEg0VUE4enJCdF9KWXhKSjRR?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQVW9Sa0xkNHBUTnJaYXZfUFJKTHg4VmVXSDBIQ1pXMWlYX3VoOUZTT2tGTlFCWEF6aldxbkJJbGtVOV9IT1ZSUjNsZG81b3hUYWtvSjFLaWY5U0hzSHJOaW5uMGFER3hwV3Vhb0Z4bmJjNFFQcFd3QTJwYkc4MElMV2RFZmJsdUxkQ3dOVXRJaVl1X2NmS3Z5V2pmZ1dZRHdpdzhuLWlrREhzOHVyaUtVS0hQR2ZDamFrTTVMQl9jelYzYnhyUUdHc2pEaDhJeXoxQ1hxeVdaaU53UlZxSEhydTJBS2pKUEtIVzBwOU5SeHl1amVGR1BkSjhqUWNIR3JWd0lFNmRPYWZyaDJXUl80Yks3UzVfUXVEZm1lTTBjMnFjSTk3aGFDTkxSam9rS1l3X2xVWmltWGFrOWhvMEg0VUE4enJCdF9KWXhKSjRR?oc=5"
-        },
-        {
-          "source": "CMoney",
-          "published_at": "2026-12-05T09:35:55.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81Z2ZKajg4VHExYUdiNV9GWDV2ajJaT3k2dFQtRDJtWVR2OEpPZHdmWkpsM2R5N3VWc1NmN2FWR192eFJzYVh4NjkwT3ZpMmVrVFQwSHRVTWI?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE81Z2ZKajg4VHExYUdiNV9GWDV2ajJaT3k2dFQtRDJtWVR2OEpPZHdmWkpsM2R5N3VWc1NmN2FWR192eFJzYVh4NjkwT3ZpMmVrVFQwSHRVTWI?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-06",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQVW9Sa0xkNHBUTnJaYXZfUFJKTHg4VmVXSDBIQ1pXMWlYX3VoOUZTT2tGTlFCWEF6aldxbkJJbGtVOV9IT1ZSUjNsZG81b3hUYWtvSjFLaWY5U0hzSHJOaW5uMGFER3hwV3Vhb0Z4bmJjNFFQcFd3QTJwYkc4MElMV2RFZmJsdUxkQ3dOVXRJaVl1X2NmS3Z5V2pmZ1dZRHdpdzhuLWlrREhzOHVyaUtVS0hQR2ZDamFrTTVMQl9jelYzYnhyUUdHc2pEaDhJeXoxQ1hxeVdaaU53UlZxSEhydTJBS2pKUEtIVzBwOU5SeHl1amVGR1BkSjhqUWNIR3JWd0lFNmRPYWZyaDJXUl80Yks3UzVfUXVEZm1lTTBjMnFjSTk3aGFDTkxSam9rS1l3X2xVWmltWGFrOWhvMEg0VUE4enJCdF9KWXhKSjRR?oc=5",
-      "summary": "「房地合一稅」上路10年！每4人1人賣房「沒稅可繳」，短線稅額首度跌破10億 TEEPR 亮新聞"
-    },
-    {
-      "id": "9638364d30288e3a",
-      "source": "聚財網",
-      "title": "房市投機歹賺2》房地合一稅上路10年 「無」繳稅額占比創高",
-      "published_at": "2026-12-05T23:45:06.000Z",
-      "original_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PVjI4MGNtQ29BSng4cUZ5cHpiN050MGpMMkxudlg3MUpxQXFwU1lWNThxaG16Mk9mVlY4VDVFRkY3TjhYRzVUeEgzNWs?oc=5",
-      "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PVjI4MGNtQ29BSng4cUZ5cHpiN050MGpMMkxudlg3MUpxQXFwU1lWNThxaG16Mk9mVlY4VDVFRkY3TjhYRzVUeEgzNWs?oc=5",
-      "excerpt": "房市投機歹賺2》房地合一稅上路10年 「無」繳稅額占比創高 聚財網",
-      "image_url": null,
-      "category": "稅務",
-      "region": "全台灣",
-      "keywords": [
-        "房市"
-      ],
-      "collected_at": "2026-12-07T05:24:02.606Z",
-      "refreshed_at": "2026-12-07T05:24:02.606Z",
-      "refresh_batch": "f5cb1c383cbf",
-      "importance_score": 55,
-      "fetch_status": "google_news_redirect",
-      "sources": [
-        {
-          "source": "聚財網",
-          "published_at": "2026-12-05T23:45:06.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PVjI4MGNtQ29BSng4cUZ5cHpiN050MGpMMkxudlg3MUpxQXFwU1lWNThxaG16Mk9mVlY4VDVFRkY3TjhYRzVUeEgzNWs?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PVjI4MGNtQ29BSng4cUZ5cHpiN050MGpMMkxudlg3MUpxQXFwU1lWNThxaG16Mk9mVlY4VDVFRkY3TjhYRzVUeEgzNWs?oc=5"
-        },
-        {
-          "source": "自由財經",
-          "published_at": "2026-12-05T23:35:00.000Z",
-          "original_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fdkNSM3lQTDN6RGFhcm9SLU1IdFZRNDZTXzNNRFZob241Uk1xSlFxaFVQbmJmQkJieF83MUhNLWtjalY1M3l5Q0VBRDJlVE5IVlNJVmpNclNwUlVfOFZr0gFkQVVfeXFMUE85ZC12aGlQczR0Z0hwbWw0X19kYVRiNkd1YTFndFE5U0VteFhxWTdkazE0UkNEMjkyNUMwazAtbVF0ZnQ2bnhTa0VHdHZLelZZTkVYT24yVEhUSF8zOVM3cU5tcQ?oc=5",
-          "google_news_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fdkNSM3lQTDN6RGFhcm9SLU1IdFZRNDZTXzNNRFZob241Uk1xSlFxaFVQbmJmQkJieF83MUhNLWtjalY1M3l5Q0VBRDJlVE5IVlNJVmpNclNwUlVfOFZr0gFkQVVfeXFMUE85ZC12aGlQczR0Z0hwbWw0X19kYVRiNkd1YTFndFE5U0VteFhxWTdkazE0UkNEMjkyNUMwazAtbVF0ZnQ2bnhTa0VHdHZLelZZTkVYT24yVEhUSF8zOVM3cU5tcQ?oc=5"
-        }
-      ],
-      "buyerTalk": "這則消息和您的貸款、自備款或稅費比較有關，但先不用緊張，也不要只看標題就改變購屋計畫。建議先確認是否已正式生效，再請銀行依您的收入、負債與名下房屋試算，出價時也多留一點資金空間。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "sellerTalk": "這類政策或貸款消息，可能讓買方需要更多時間準備自備款及確認核貸。建議先把房屋資料整理完整，並參考同社區近期成交與目前競品來定價，簽約和交屋時間也保留彈性。實際條件仍以主管機關、銀行或專業人士最新公告與個案審核為準。",
-      "publishedAt": "2026-12-05",
-      "relativeTime": "72小時內",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PVjI4MGNtQ29BSng4cUZ5cHpiN050MGpMMkxudlg3MUpxQXFwU1lWNThxaG16Mk9mVlY4VDVFRkY3TjhYRzVUeEgzNWs?oc=5",
-      "summary": "房市投機歹賺2》房地合一稅上路10年 「無」繳稅額占比創高 聚財網"
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyaWlPal85N2FRYkxqakJQaWVDV1JqdF9iLW9NMFF3QXFKdmlwQ2dCRXNUTmJyRUdscEZVUUF3aWlTN3ZiYXoyNmZ2dEZNbTZPd1NBdkFreVVoUWV2OEh1UA?oc=5",
+      "summary": "房貸難申請！新青安後期審核趨嚴 年所得50萬以下申貸量縮最顯著 都更全都通"
     }
   ]
 }
